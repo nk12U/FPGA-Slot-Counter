@@ -1,109 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1260" viewBox="0 0 1800 1260" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <defs>
-<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker>
-<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
 </defs>
-<rect width="1500" height="960" fill="#ffffff"/>
-<text x="40" y="40" text-anchor="start" dominant-baseline="central" font-size="30" font-weight="700" fill="#222">State Transition Diagram</text>
-<rect x="790" y="70" width="680" height="370" rx="22" fill="#f3f7fc" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="810" y="96" text-anchor="start" dominant-baseline="central" font-size="22" font-weight="700" fill="#1f5fa8">SLOT</text>
-<ellipse cx="900" cy="230" rx="70" ry="30" fill="#ffffff" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="900" y="230" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#1f5fa8">INIT</text>
-<ellipse cx="1110" cy="230" rx="70" ry="30" fill="#ffffff" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="1110" y="230" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#1f5fa8">SPIN</text>
-<ellipse cx="1360" cy="160" rx="70" ry="30" fill="#ffffff" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="1360" y="160" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#1f5fa8">WIN</text>
-<ellipse cx="1360" cy="300" rx="70" ry="30" fill="#ffffff" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="1360" y="300" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#1f5fa8">LOSE</text>
-<line x1="970.0" y1="230.0" x2="1040.0" y2="230.0" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<text x="1005" y="210" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">show 0369</text>
-<path d="M 1082 257 C 1055 320, 1165 320, 1138 258" fill="none" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<text x="1110" y="332" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">BTNC: stop next digit</text>
-<text x="1110" y="350" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">BTNU / BTND: spin speed</text>
-<line x1="1168.6" y1="213.6" x2="1301.4" y2="176.4" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<line x1="1168.6" y1="246.4" x2="1301.4" y2="283.6" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<text x="1255" y="150" text-anchor="end" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">last BTNC,</text>
-<text x="1255" y="168" text-anchor="end" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">all match</text>
-<text x="1255" y="292" text-anchor="end" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">last BTNC,</text>
-<text x="1255" y="310" text-anchor="end" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">no match</text>
-<path d="M 1340 131 C 1280 75, 960 80, 900 200" fill="none" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<text x="1130" y="112" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">after 3 s</text>
-<path d="M 1340 329 C 1280 450, 960 420, 900 260" fill="none" stroke="#1f5fa8" stroke-width="2.2" marker-end="url(#ab)"/>
-<text x="1405" y="372" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#1f5fa8">after 0.4 s</text>
-<ellipse cx="160" cy="560" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="160" y="560" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#222">IDLE</text>
-<ellipse cx="450" cy="560" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="450" y="560" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#222">SET3</text>
-<ellipse cx="720" cy="560" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="720" y="560" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#222">SET2</text>
-<ellipse cx="990" cy="560" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="990" y="560" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#222">SET1</text>
-<ellipse cx="1260" cy="560" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="1260" y="560" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#222">SET0</text>
-<ellipse cx="450" cy="840" rx="95" ry="38" fill="#ffffff" stroke="#222" stroke-width="2.5"/>
-<text x="450" y="840" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#222">COUNT</text>
-<ellipse cx="130" cy="190" rx="95" ry="38" fill="#ffffff" stroke="#c0392b" stroke-width="2.5"/>
-<text x="130" y="190" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#c0392b">JOHNSON</text>
-<ellipse cx="370" cy="190" rx="95" ry="38" fill="#ffffff" stroke="#c0392b" stroke-width="2.5"/>
-<text x="370" y="190" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#c0392b">GRAY</text>
-<ellipse cx="610" cy="190" rx="95" ry="38" fill="#ffffff" stroke="#c0392b" stroke-width="2.5"/>
-<text x="610" y="179" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#c0392b">DOWN</text>
-<text x="610" y="201" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#c0392b">COUNT</text>
-<line x1="163.9" y1="521.5" x2="140.1" y2="227.4" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<line x1="126.1" y1="228.5" x2="149.9" y2="522.6" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<text x="187.66402430916852" y="356.7421048104747" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW2 ON</text>
-<text x="99.95186807507704" y="363.85390126188753" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW2 OFF</text>
-<line x1="187.1" y1="526.4" x2="355.1" y2="230.5" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<line x1="342.9" y1="223.6" x2="174.9" y2="519.5" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<text x="309.92357244363706" y="380.93713333451296" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW1 ON</text>
-<text x="236.86995556379654" y="339.4742697000089" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW1 OFF</text>
-<line x1="206.0" y1="531.2" x2="572.9" y2="229.6" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<line x1="564.0" y1="218.8" x2="197.1" y2="520.4" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<text x="445.8221565263807" y="374.1863551421244" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW3 ON</text>
-<text x="397.5541461573457" y="315.48201820681163" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW3 OFF</text>
-<line x1="239.2" y1="544.6" x2="791.9" y2="386.7" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<line x1="788.1" y1="373.3" x2="235.4" y2="531.2" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
-<text x="586.5690853801002" y="463.083495226076" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW4 ON</text>
-<text x="573.382471241026" y="416.9303457393165" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#c0392b">SW4 OFF</text>
-<line x1="255.0" y1="560.0" x2="355.0" y2="560.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="305.0" y="542.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<line x1="545.0" y1="550.0" x2="625.0" y2="550.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<line x1="625.0" y1="570.0" x2="545.0" y2="570.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="585.0" y="530.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNR</text>
-<text x="585.0" y="590.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNL</text>
-<line x1="815.0" y1="550.0" x2="895.0" y2="550.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<line x1="895.0" y1="570.0" x2="815.0" y2="570.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="855.0" y="530.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNR</text>
-<text x="855.0" y="590.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNL</text>
-<line x1="1085.0" y1="550.0" x2="1165.0" y2="550.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<line x1="1165.0" y1="570.0" x2="1085.0" y2="570.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="1125.0" y="530.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNR</text>
-<text x="1125.0" y="590.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNL</text>
-<line x1="450.0" y1="598.0" x2="450.0" y2="802.0" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="476.0" y="689.8" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<line x1="685.8" y1="595.5" x2="484.2" y2="804.5" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="556.2028329672114" y="692.4070688630255" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<line x1="932.0" y1="590.1" x2="508.0" y2="809.9" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="665.6370193557146" y="698.9008370400454" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<line x1="1188.1" y1="584.8" x2="521.9" y2="815.2" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="766.5563207514795" y="703.0635266346634" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<line x1="413.6" y1="804.9" x2="196.4" y2="595.1" stroke="#222222" stroke-width="2.2" marker-end="url(#ak)"/>
-<text x="325.837835410987" y="678.4179561814777" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#222222">BTNC</text>
-<text x="855" y="495" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="400" fill="#555">BTNU / BTND: change the selected digit (0–9)</text>
-<rect x="1010" y="700" width="450" height="225" rx="12" fill="#fafafa" stroke="#bbb"/>
-<text x="1030" y="726" text-anchor="start" dominant-baseline="central" font-size="18" font-weight="700" fill="#222">Legend</text>
-<text x="1030" y="760" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="700" fill="#222">BTNC / BTNL / BTNR</text>
-<text x="1210" y="760" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">center / left / right button</text>
-<text x="1030" y="788" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="700" fill="#222">BTNU / BTND</text>
-<text x="1210" y="788" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">up / down button</text>
-<text x="1030" y="816" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="700" fill="#222">SW1–SW4</text>
-<text x="1210" y="816" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">toggle switches</text>
-<line x1="1030" y1="844" x2="1070" y2="844" stroke="#c0392b" stroke-width="2.5"/>
-<text x="1080" y="844" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">switch</text>
-<line x1="1160" y1="844" x2="1200" y2="844" stroke="#222222" stroke-width="2.5"/>
-<text x="1210" y="844" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">button</text>
-<line x1="1290" y1="844" x2="1330" y2="844" stroke="#1f5fa8" stroke-width="2.5"/>
-<text x="1340" y="844" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="400" fill="#222">slot sub-state</text>
-<text x="1030" y="880" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="400" fill="#555">In IDLE, if several switches are on: SW1 > SW2 > SW3 > SW4</text>
+<rect width="1800" height="1260" fill="#fff"/>
+<rect x="960" y="30" width="820" height="580" rx="28" fill="#f3f7fc" stroke="#1f5fa8" stroke-width="3.5"/>
+<text x="988" y="70" text-anchor="start" dominant-baseline="central" font-size="38" font-weight="700" fill="#1f5fa8">SLOT</text>
+<ellipse cx="1080" cy="320" rx="100" ry="46" fill="#fff" stroke="#1f5fa8" stroke-width="3.5"/>
+<text x="1080" y="320" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#1f5fa8">INIT</text>
+<ellipse cx="1350" cy="320" rx="100" ry="46" fill="#fff" stroke="#1f5fa8" stroke-width="3.5"/>
+<text x="1350" y="320" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#1f5fa8">SPIN</text>
+<ellipse cx="1650" cy="180" rx="100" ry="46" fill="#fff" stroke="#1f5fa8" stroke-width="3.5"/>
+<text x="1650" y="180" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#1f5fa8">WIN</text>
+<ellipse cx="1650" cy="460" rx="100" ry="46" fill="#fff" stroke="#1f5fa8" stroke-width="3.5"/>
+<text x="1650" y="460" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#1f5fa8">LOSE</text>
+<line x1="1180.0" y1="320.0" x2="1250.0" y2="320.0" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<line x1="1420.2" y1="287.2" x2="1579.8" y2="212.8" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<line x1="1420.2" y1="352.8" x2="1579.8" y2="427.2" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<text x="1490" y="205" text-anchor="end" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">match</text>
+<text x="1480" y="352" text-anchor="start" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">no match</text>
+<path d="M 1310 362 C 1275 450, 1425 450, 1390 362" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<text x="1350" y="460" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">BTNC</text>
+<path d="M 1620 136 C 1550 50, 1150 90, 1080 274" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<text x="1330" y="150" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">3 s</text>
+<path d="M 1620 504 C 1550 610, 1150 610, 1080 366" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
+<text x="1600" y="560" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">0.4 s</text>
+<ellipse cx="175" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="175" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">IDLE</text>
+<ellipse cx="535" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="535" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">SET3</text>
+<ellipse cx="875" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="875" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">SET2</text>
+<ellipse cx="1215" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="1215" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">SET1</text>
+<ellipse cx="1555" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="1555" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">SET0</text>
+<ellipse cx="535" cy="1110" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
+<text x="535" y="1110" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">COUNT</text>
+<ellipse cx="165" cy="150" rx="128" ry="54" fill="#fff" stroke="#c0392b" stroke-width="3.5"/>
+<text x="165" y="150" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#c0392b">JOHNSON</text>
+<ellipse cx="465" cy="150" rx="128" ry="54" fill="#fff" stroke="#c0392b" stroke-width="3.5"/>
+<text x="465" y="150" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#c0392b">GRAY</text>
+<ellipse cx="780" cy="150" rx="158" ry="54" fill="#fff" stroke="#c0392b" stroke-width="3.5"/>
+<text x="780" y="150" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#c0392b">DOWNCOUNT</text>
+<line x1="165.1" y1="716.1" x2="156.9" y2="204.1" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<line x1="174.9" y1="203.9" x2="183.1" y2="715.9" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<text x="148" y="460" text-anchor="end" dominant-baseline="central" font-size="32" font-weight="500" fill="#c0392b">SW2</text>
+<line x1="191.6" y1="713.2" x2="432.1" y2="199.2" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<line x1="448.4" y1="206.8" x2="207.9" y2="720.8" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<text x="300" y="451" text-anchor="end" dominant-baseline="central" font-size="32" font-weight="500" fill="#c0392b">SW1</text>
+<line x1="217.3" y1="713.8" x2="724.8" y2="193.6" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<line x1="737.7" y1="206.2" x2="230.2" y2="726.4" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<text x="462" y="445" text-anchor="end" dominant-baseline="central" font-size="32" font-weight="500" fill="#c0392b">SW3</text>
+<line x1="280.8" y1="732.4" x2="957.7" y2="551.3" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<line x1="962.3" y1="568.7" x2="285.4" y2="749.8" stroke="#c0392b" stroke-width="3.5" marker-end="url(#r)"/>
+<text x="681" y="603" text-anchor="end" dominant-baseline="central" font-size="32" font-weight="500" fill="#c0392b">SW4</text>
+<line x1="303.0" y1="770.0" x2="407.0" y2="770.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="355" y="804" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNC</text>
+<line x1="663.0" y1="757.0" x2="747.0" y2="757.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="747.0" y1="783.0" x2="663.0" y2="783.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="705" y="722" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNR</text>
+<text x="705" y="818" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNL</text>
+<line x1="1003.0" y1="757.0" x2="1087.0" y2="757.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="1087.0" y1="783.0" x2="1003.0" y2="783.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="1045" y="722" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNR</text>
+<text x="1045" y="818" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNL</text>
+<line x1="1343.0" y1="757.0" x2="1427.0" y2="757.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="1427.0" y1="783.0" x2="1343.0" y2="783.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="1385" y="722" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNR</text>
+<text x="1385" y="818" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNL</text>
+<line x1="535.0" y1="824.0" x2="535.0" y2="1056.0" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="875.0" y1="824.0" x2="592.4" y2="1061.7" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="1215.0" y1="824.0" x2="625.6" y2="1071.9" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<line x1="1555.0" y1="824.0" x2="641.6" y2="1080.1" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="570" y="945" text-anchor="start" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNC</text>
+<line x1="482.8" y1="1060.7" x2="227.2" y2="819.3" stroke="#222222" stroke-width="3.5" marker-end="url(#k)"/>
+<text x="385" y="908" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">BTNC</text>
+<line x1="1180" y1="1000" x2="1260" y2="1000" stroke="#c0392b" stroke-width="4.5"/>
+<text x="1280" y="1000" text-anchor="start" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">SWn: ON → mode, OFF → IDLE</text>
+<line x1="1180" y1="1070" x2="1260" y2="1070" stroke="#222222" stroke-width="4.5"/>
+<text x="1280" y="1070" text-anchor="start" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">button</text>
+<line x1="1180" y1="1140" x2="1260" y2="1140" stroke="#1f5fa8" stroke-width="4.5"/>
+<text x="1280" y="1140" text-anchor="start" dominant-baseline="central" font-size="32" font-weight="500" fill="#222222">slot sub-state</text>
 </svg>
