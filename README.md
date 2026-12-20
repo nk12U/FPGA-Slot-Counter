@@ -1,8 +1,10 @@
-# FPGA-4bit-counter
+# FPGA Slot Counter
+
+**A 4-digit counter and slot machine on the BASYS3 7-segment display, written in Verilog.**
 
 ## Overview
 
-A 4-digit counter on the BASYS3 7-segment display, with five modes: up counter, down counter, Gray code counter, Johnson counter, and slot machine.
+Five modes on one board: up counter, down counter, Gray code counter, Johnson counter, and a slot machine with adjustable spin speed.
 
 ## Environment
 
@@ -10,11 +12,11 @@ A 4-digit counter on the BASYS3 7-segment display, with five modes: up counter, 
 - IDE: [Vivado 2023.1](https://japan.xilinx.com/support/download/index.html/content/xilinx/ja/downloadNav/vivado-design-tools/archive.html)
 - Text Editor: [VSCode](https://code.visualstudio.com/)
 
-<img src = "https://github.com/nk12U/FPGA-4bit-counter/blob/main/image/BASYS3.jpg" width="70%">
+<img src = "image/BASYS3.jpg" width="70%">
 
 ## I/O interface
 
-<img src = "https://github.com/nk12U/FPGA-4bit-counter/blob/main/image/IO interface.png">
+<img src = "image/IO%20interface.png">
 
 | Port | BASYS3 pin | Use |
 |---|---|---|
@@ -43,9 +45,9 @@ From `IDLE`, press `BTNC` to set the start value, or turn on one of `SW1`–`SW4
 
 ## State Transition Diagram
 
-<img src = "https://github.com/nk12U/FPGA-4bit-counter/blob/main/image/state transition diagram.png">
+<img src = "image/state%20transition%20diagram.png">
 
-The diagram does not show the slot machine mode (`SLOT`) yet.
+The source of the diagram is `image/state transition diagram.svg`.
 
 ## Modules
 
@@ -65,7 +67,3 @@ The diagram does not show the slot machine mode (`SLOT`) yet.
 - Buttons are debounced in `BTN.v`; `CONTROL.v` only detects the rising edge.
 - `SW1`–`SW4` go through a 2-stage flip-flop synchronizer before the state machine uses them.
 - The spin speed has its own counter, so changing it does not affect the win flashing or the win/lose display time.
-
-## Future work
-
-- Update the state transition diagram to include the slot machine mode
