@@ -47,13 +47,10 @@ module CONTROL (
   localparam S_SPIN    = 2'd1; // スピン状態
   localparam S_WIN     = 2'd2; // 当たり状態
   localparam S_LOSE    = 2'd3; // 外れ状態
-  localparam WIN_TIME  = 6'd29; // 当たり状態の表示時間
-  localparam LOSE_TIME = 6'd3; // 外れ状態の表示時間
   
   reg [1:0] slot_phase; // SLOTマシンのサブ状態変数
   reg [1:0] slot_pos;   // SLOTマシンの停止桁位置
-  reg [5:0] slot_timer; // SLOTマシンの当たり/外れ状態の表示時間カウンタ 
-  reg [15:0] fast_cnt;  // 約0.1秒に分周したカウンタ（当たりの点滅、当たり/外れの表示時間用）
+  reg [15:0] fast_cnt;  // 約0.1秒に分周したカウンタ（当たりの点滅用）
   reg       flash;      // 約0.1秒ごとに反転する信号（当たりの点滅用）
   wire      fast_tick = (fast_cnt == FAST_TH); // 約0.1秒に分周したクロックパルス
 
@@ -196,7 +193,6 @@ module CONTROL (
       johnson_counter <= 4'b0000;
       slot_phase <= S_INIT;
       slot_pos <= 2'd3;
-      slot_timer <= 6'd0;
     end else 
     begin
       case (state)
@@ -264,7 +260,6 @@ module CONTROL (
               LED1 <= 4'd6;
               LED0 <= 4'd9;
               slot_pos <= 2'd3;
-              slot_timer <= 6'd0;
               slot_phase <= S_SPIN;
             end
             S_SPIN: begin
@@ -277,7 +272,6 @@ module CONTROL (
               end
               if (s_btnc_push) begin
                 if (slot_pos == 2'd0) begin
-                  slot_timer <= 6'd0;
                   if (LED3 == LED2 && LED2 == LED1 && LED1 == LED0) begin
                     slot_phase <= S_WIN;
                   end else begin
@@ -288,17 +282,8 @@ module CONTROL (
                 end
               end
             end
-            S_WIN: begin
-              if (fast_tick) begin
-                if (slot_timer == WIN_TIME) slot_phase <= S_INIT;
-                else slot_timer <= slot_timer + 6'd1;
-              end
-            end
-            S_LOSE: begin
-              if (fast_tick) begin
-                if (slot_timer == LOSE_TIME) slot_phase <= S_INIT;
-                else slot_timer <= slot_timer + 6'd1;
-              end
+            S_WIN, S_LOSE: begin // 中央ボタンで次のゲームへ
+              if (s_btnc_push) slot_phase <= S_INIT;
             end
           endcase
         end

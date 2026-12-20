@@ -2,8 +2,6 @@
 
 A 4-digit counter and slot machine for the BASYS3 7-segment display, written in Verilog.
 
-<img src="image/BASYS3.jpg" width="60%">
-
 ## How to use
 
 | Input | Board | Function |
@@ -19,7 +17,7 @@ A 4-digit counter and slot machine for the BASYS3 7-segment display, written in 
 | `SET3`–`SET0` | Set the start value; the selected digit stays lit |
 | `COUNT` / `DOWNCOUNT` | Decimal up / down counter, every 0.5 s |
 | `GRAY` / `JOHNSON` | 4-bit Gray / Johnson counter, one bit per digit, every 0.5 s |
-| `SLOT` | `BTNC` stops the digits left to right; four of a kind wins. Speed: 0.5 / 0.25 / 0.125 / 0.0625 s |
+| `SLOT` | `BTNC` stops the digits left to right (four of a kind wins), then starts the next game. Speed: 0.5 / 0.25 / 0.125 / 0.0625 s |
 
 ## State Transition Diagram
 
@@ -52,9 +50,11 @@ A 4-digit counter and slot machine for the BASYS3 7-segment display, written in 
 
 - One clock; timings are enable pulses with thresholds derived from `CLK_HZ`.
 - Switches go through a 2-FF synchronizer.
-- The spin has its own counter, so speed changes don't affect the win/lose timing.
+- The spin has its own counter, so speed changes don't affect the win flashing.
 
 ## Environment
 
 - [BASYS3](https://digilent.com/reference/programmable-logic/basys-3/start)
 - Vivado 2023.1
+
+<img src="image/BASYS3.jpg" width="60%">

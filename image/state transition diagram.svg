@@ -23,9 +23,9 @@
 <path d="M 1310 362 C 1275 450, 1425 450, 1390 362" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
 <text x="1350" y="460" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">BTNC</text>
 <path d="M 1620 136 C 1550 50, 1150 90, 1080 274" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
-<text x="1330" y="150" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">3 s</text>
+<text x="1330" y="150" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">BTNC</text>
 <path d="M 1620 504 C 1550 610, 1150 610, 1080 366" fill="none" stroke="#1f5fa8" stroke-width="3.5" marker-end="url(#b)"/>
-<text x="1600" y="560" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">0.4 s</text>
+<text x="1600" y="560" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="500" fill="#1f5fa8">BTNC</text>
 <ellipse cx="175" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
 <text x="175" y="770" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#222222">IDLE</text>
 <ellipse cx="535" cy="770" rx="128" ry="54" fill="#fff" stroke="#222222" stroke-width="3.5"/>
