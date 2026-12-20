@@ -15,6 +15,7 @@ module FPGA_TOP (
   input   wire          SW1,
   input   wire          SW2,
   input   wire          SW3,
+  input   wire          SW4,
   //
   output  wire  [11:0]  SEG,
   output  wire  [15:0]  LED
@@ -57,6 +58,7 @@ module FPGA_TOP (
     .I_SW1              ( SW1                   ),  // 追加部分
     .I_SW2              ( SW2                   ),  // 追加部分
     .I_SW3              ( SW3                   ),  // 追加部分
+    .I_SW4              ( SW4                   ),  // 追加部分
     // 7SEG LED出力
     .O_LED7SEG3         ( s_led7seg3            ),  // output [3:0]
     .O_LED7SEG2         ( s_led7seg2            ),  // output [3:0]
