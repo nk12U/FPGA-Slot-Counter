@@ -16,7 +16,19 @@ Five modes on one board: up counter, down counter, Gray code counter, Johnson co
 
 ## I/O interface
 
-<img src = "image/IO%20interface.png">
+### `CONTROL` module interface
+
+| Port | Direction | Width | Description |
+|---|---|---|---|
+| `I_RESET` | input | 1 | Resets the module when `1` |
+| `I_CLK` | input | 1 | 390.625 kHz clock |
+| `I_BTNU` `I_BTNL` `I_BTNC` `I_BTNR` `I_BTND` | input | 1 each | Push buttons, `1` while pressed (debounced by `BTN.v`) |
+| `I_SW1` `I_SW2` `I_SW3` `I_SW4` | input | 1 each | Toggle switches, `1` while on |
+| `O_LED7SEG3` – `O_LED7SEG0` | output | 4 each | Value shown on each 7-segment digit |
+| `O_LEDDOTS` | output | 4 | Decimal point of each digit, 1 bit per digit |
+| `O_LEDDRVEN` | output | 4 | Turns each digit on or off, 1 bit per digit |
+
+### Board pins
 
 | Port | BASYS3 pin | Use |
 |---|---|---|
